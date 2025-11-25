@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Flappy Reno - Viaje Navideño</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="ui-layer">
+            <div id="start-screen" class="screen active">
+                <h1>Flappy Reno</h1>
+                <p class="subtitle">Viaje Navideño</p>
+                <p class="instruction">Toca para volar</p>
+                <button id="start-btn" class="btn-primary">Jugar</button>
+            </div>
+
+            <div id="game-over-screen" class="screen hidden">
+                <div class="postcard">
+                    <h2>¡Feliz Navidad!</h2>
+                    <div class="score-display">
+                        <p>Puntaje</p>
+                        <span id="final-score">0</span>
+                    </div>
+                    <div class="location-display">
+                        <p>Llegaste a:</p>
+                        <span id="final-location">Arequipa</span>
+                    </div>
+                    <p class="share-text">Toma una captura y compártela</p>
+                </div>
+                <button id="restart-btn" class="btn-primary">Intentar de nuevo</button>
+            </div>
+
+            <div id="score-hud" class="hidden">
+                <span id="current-score">0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Preload Images (Generated assets will be referenced here) -->
+    <div style="display:none;">
+        <img id="bg-arequipa" src="images/arequipa_background.png" alt="Arequipa">
+        <img id="bg-cdmx" src="images/cdmx_background.png" alt="CDMX">
+        <img id="bg-cancun" src="images/cancun_background.png" alt="Cancun">
+        <img id="bg-miami" src="images/miami_background.png" alt="Miami">
+        <img id="bg-la" src="images/los_angeles_background.png" alt="Los Angeles">
+        <img id="bg-ba" src="images/buenos_aires_background.png" alt="Buenos Aires">
+        <img id="bg-bariloche" src="images/bariloche_background.png" alt="Bariloche">
+        <img id="bg-orlando" src="images/orlando_background.png" alt="Orlando">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
